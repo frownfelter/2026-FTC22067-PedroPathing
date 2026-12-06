@@ -6,7 +6,7 @@ import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.util.ElapsedTime;
 
 @Autonomous(name = "FORWARD", group = "Robot")
-public class FORWARD extends LinearOpMode {
+public class Forward extends LinearOpMode {
     private static final double DRIVE_POWER = 0.25;
     private static final double DRIVE_SECONDS = 2;
 
@@ -25,8 +25,8 @@ public class FORWARD extends LinearOpMode {
         // Match the motor directions used in UseThisOne2627.java.
         frontLeftDrive.setDirection(DcMotor.Direction.REVERSE);
         backLeftDrive.setDirection(DcMotor.Direction.REVERSE);
-        frontRightDrive.setDirection(DcMotor.Direction.REVERSE);
-        backRightDrive.setDirection(DcMotor.Direction.REVERSE);
+        frontRightDrive.setDirection(DcMotor.Direction.FORWARD);
+        backRightDrive.setDirection(DcMotor.Direction.FORWARD);
 
         setDriveMode(DcMotor.RunMode.RUN_WITHOUT_ENCODER);
         setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
