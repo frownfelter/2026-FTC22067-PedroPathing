@@ -62,9 +62,9 @@ public class redFar extends OpMode {
                 break;
             case SHOOT_PRELOAD:
                 if (!follower.isBusy() && pathTimer.getElapsedTimeSeconds() > 3) {
-                    intake.setPower(.95);
+                    intake.setPower(.7);
                 }
-                if (pathTimer.getElapsedTimeSeconds() > 7) {
+                if (pathTimer.getElapsedTimeSeconds() > 10) {
                     follower.followPath(driveShootPosInPos, true);
                     setPathState(PathState.DRIVE_SHOOTPOS_INPOS);
                     intake.setPower(0);
